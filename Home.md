@@ -1,6 +1,6 @@
 # Welcome to AnimalList
 
-### The Content component serves as the homepage of the AnimalList app. It presents users with two main options: adding a new animal or editing existing animals. Users can click on either card to navigate to the respective pages for adding or managing animals.
+The Content component serves as the homepage of the AnimalList app. It presents users with two main options: adding a new animal or editing existing animals. Users can click on either card to navigate to the respective pages for adding or managing animals.
 
 ## Key Features:
 Add Animal: Users can click to add new animal details to the database.
